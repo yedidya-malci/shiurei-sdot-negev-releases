@@ -1,6 +1,6 @@
 {
-    "apkUrl": "https://github.com/yedidya-malci/shiurei-sdot-negev-releases/releases/download/v3.3.1/shiurei-sdot-negev-v3.3.1.apk",
-    "versionCode": 9,
-    "versionName": "3.3.1",
-    "notes": "גרסה 3.3.1: חיבור חי ומאובטח ל-API הרשמי של הישיבה (שיעורים חדשים מתעדכנים אוטומטית!), עצירה בסגירת החלון עם השארת הבאנר, וכפתור הסבר לגיבוי."
+    "apkUrl": "https://github.com/yedidya-malci/shiurei-sdot-negev-releases/releases/download/v3.4/shiurei-sdot-negev-v3.4.apk",
+    "versionCode": 10,
+    "versionName": "3.4",
+    "notes": "גרסה 3.4: כפתור משוב ודיווח על תקלות חדש בתוך ההגדרות (חד-כיווני ישירות למפתח)."
 }
